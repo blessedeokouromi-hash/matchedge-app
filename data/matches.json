@@ -1,11 +1,89 @@
 [
   {
-    "match_id": 560662,
-    "league": "Premier League",
-    "home": "Tottenham Hotspur FC",
-    "away": "Fulham FC",
+    "match_id": 564770,
+    "league": "La Liga",
+    "home": "Deportivo Alavés",
+    "away": "RCD Espanyol de Barcelona",
     "time": "20:00",
-    "date": "2026-12-03",
+    "date": "2026-12-04",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 558502,
+    "league": "Serie A",
+    "home": "Bologna FC 1909",
+    "away": "AS Roma",
+    "time": "19:45",
+    "date": "2026-12-04",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 565882,
+    "league": "Bundesliga",
+    "home": "FC Bayern München",
+    "away": "SC Paderborn 07",
+    "time": "19:30",
+    "date": "2026-12-04",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 559609,
+    "league": "Ligue 1",
+    "home": "Toulouse FC",
+    "away": "Paris Saint-Germain FC",
+    "time": "19:45",
+    "date": "2026-12-04",
     "form": [
       "🟩",
       "🟨",
