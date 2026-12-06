@@ -1,297 +1,11 @@
 [
   {
-    "match_id": 560676,
+    "match_id": 560675,
     "league": "Premier League",
-    "home": "Chelsea FC",
-    "away": "Liverpool FC",
-    "time": "12:30",
-    "date": "2026-12-05",
-    "form": [
-      "🟩",
-      "🟨",
-      "🟩",
-      "⬛",
-      "🟩"
-    ],
-    "prediction": {
-      "market": "1X2",
-      "pick": "1",
-      "label": "Home Win",
-      "probability": 46,
-      "confidence": "Brave"
-    },
-    "value": false,
-    "odds_home": 2.2,
-    "odds_draw": 3.3,
-    "odds_away": 3.2
-  },
-  {
-    "match_id": 560673,
-    "league": "Premier League",
-    "home": "Manchester United FC",
-    "away": "Coventry City FC",
-    "time": "15:00",
-    "date": "2026-12-05",
-    "form": [
-      "🟩",
-      "🟨",
-      "🟩",
-      "⬛",
-      "🟩"
-    ],
-    "prediction": {
-      "market": "1X2",
-      "pick": "1",
-      "label": "Home Win",
-      "probability": 46,
-      "confidence": "Brave"
-    },
-    "value": false,
-    "odds_home": 2.2,
-    "odds_draw": 3.3,
-    "odds_away": 3.2
-  },
-  {
-    "match_id": 560674,
-    "league": "Premier League",
-    "home": "Leeds United FC",
-    "away": "Ipswich Town FC",
-    "time": "15:00",
-    "date": "2026-12-05",
-    "form": [
-      "🟩",
-      "🟨",
-      "🟩",
-      "⬛",
-      "🟩"
-    ],
-    "prediction": {
-      "market": "1X2",
-      "pick": "1",
-      "label": "Home Win",
-      "probability": 46,
-      "confidence": "Brave"
-    },
-    "value": false,
-    "odds_home": 2.2,
-    "odds_draw": 3.3,
-    "odds_away": 3.2
-  },
-  {
-    "match_id": 560678,
-    "league": "Premier League",
-    "home": "AFC Bournemouth",
-    "away": "Hull City AFC",
-    "time": "15:00",
-    "date": "2026-12-05",
-    "form": [
-      "🟩",
-      "🟨",
-      "🟩",
-      "⬛",
-      "🟩"
-    ],
-    "prediction": {
-      "market": "1X2",
-      "pick": "1",
-      "label": "Home Win",
-      "probability": 46,
-      "confidence": "Brave"
-    },
-    "value": false,
-    "odds_home": 2.2,
-    "odds_draw": 3.3,
-    "odds_away": 3.2
-  },
-  {
-    "match_id": 560679,
-    "league": "Premier League",
-    "home": "Aston Villa FC",
-    "away": "Crystal Palace FC",
-    "time": "15:00",
-    "date": "2026-12-05",
-    "form": [
-      "🟩",
-      "🟨",
-      "🟩",
-      "⬛",
-      "🟩"
-    ],
-    "prediction": {
-      "market": "1X2",
-      "pick": "1",
-      "label": "Home Win",
-      "probability": 46,
-      "confidence": "Brave"
-    },
-    "value": false,
-    "odds_home": 2.2,
-    "odds_draw": 3.3,
-    "odds_away": 3.2
-  },
-  {
-    "match_id": 560680,
-    "league": "Premier League",
-    "home": "Nottingham Forest FC",
-    "away": "Brighton & Hove Albion FC",
-    "time": "17:30",
-    "date": "2026-12-05",
-    "form": [
-      "🟩",
-      "🟨",
-      "🟩",
-      "⬛",
-      "🟩"
-    ],
-    "prediction": {
-      "market": "1X2",
-      "pick": "1",
-      "label": "Home Win",
-      "probability": 46,
-      "confidence": "Brave"
-    },
-    "value": false,
-    "odds_home": 2.2,
-    "odds_draw": 3.3,
-    "odds_away": 3.2
-  },
-  {
-    "match_id": 560677,
-    "league": "Premier League",
-    "home": "Brentford FC",
-    "away": "Manchester City FC",
-    "time": "20:00",
-    "date": "2026-12-05",
-    "form": [
-      "🟩",
-      "🟨",
-      "🟩",
-      "⬛",
-      "🟩"
-    ],
-    "prediction": {
-      "market": "1X2",
-      "pick": "1",
-      "label": "Home Win",
-      "probability": 46,
-      "confidence": "Brave"
-    },
-    "value": false,
-    "odds_home": 2.2,
-    "odds_draw": 3.3,
-    "odds_away": 3.2
-  },
-  {
-    "match_id": 564772,
-    "league": "La Liga",
-    "home": "Real Racing Club de Santander",
-    "away": "RC Deportivo La Coruña",
-    "time": "13:00",
-    "date": "2026-12-05",
-    "form": [
-      "🟩",
-      "🟨",
-      "🟩",
-      "⬛",
-      "🟩"
-    ],
-    "prediction": {
-      "market": "1X2",
-      "pick": "1",
-      "label": "Home Win",
-      "probability": 46,
-      "confidence": "Brave"
-    },
-    "value": false,
-    "odds_home": 2.2,
-    "odds_draw": 3.3,
-    "odds_away": 3.2
-  },
-  {
-    "match_id": 564777,
-    "league": "La Liga",
-    "home": "Rayo Vallecano de Madrid",
-    "away": "Levante UD",
-    "time": "15:15",
-    "date": "2026-12-05",
-    "form": [
-      "🟩",
-      "🟨",
-      "🟩",
-      "⬛",
-      "🟩"
-    ],
-    "prediction": {
-      "market": "1X2",
-      "pick": "1",
-      "label": "Home Win",
-      "probability": 46,
-      "confidence": "Brave"
-    },
-    "value": false,
-    "odds_home": 2.2,
-    "odds_draw": 3.3,
-    "odds_away": 3.2
-  },
-  {
-    "match_id": 564776,
-    "league": "La Liga",
-    "home": "Villarreal CF",
-    "away": "Real Sociedad de Fútbol",
-    "time": "17:30",
-    "date": "2026-12-05",
-    "form": [
-      "🟩",
-      "🟨",
-      "🟩",
-      "⬛",
-      "🟩"
-    ],
-    "prediction": {
-      "market": "1X2",
-      "pick": "1",
-      "label": "Home Win",
-      "probability": 46,
-      "confidence": "Brave"
-    },
-    "value": false,
-    "odds_home": 2.2,
-    "odds_draw": 3.3,
-    "odds_away": 3.2
-  },
-  {
-    "match_id": 564773,
-    "league": "La Liga",
-    "home": "FC Barcelona",
-    "away": "RC Celta de Vigo",
-    "time": "20:00",
-    "date": "2026-12-05",
-    "form": [
-      "🟩",
-      "🟨",
-      "🟩",
-      "⬛",
-      "🟩"
-    ],
-    "prediction": {
-      "market": "1X2",
-      "pick": "1",
-      "label": "Home Win",
-      "probability": 46,
-      "confidence": "Brave"
-    },
-    "value": false,
-    "odds_home": 2.2,
-    "odds_draw": 3.3,
-    "odds_away": 3.2
-  },
-  {
-    "match_id": 558507,
-    "league": "Serie A",
-    "home": "AC Monza",
-    "away": "Como 1907",
+    "home": "Newcastle United FC",
+    "away": "Sunderland AFC",
     "time": "14:00",
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "form": [
       "🟩",
       "🟨",
@@ -312,12 +26,12 @@
     "odds_away": 3.2
   },
   {
-    "match_id": 558501,
-    "league": "Serie A",
-    "home": "Frosinone Calcio",
-    "away": "FC Internazionale Milano",
-    "time": "17:00",
-    "date": "2026-12-05",
+    "match_id": 560681,
+    "league": "Premier League",
+    "home": "Everton FC",
+    "away": "Fulham FC",
+    "time": "14:00",
+    "date": "2026-12-06",
     "form": [
       "🟩",
       "🟨",
@@ -338,12 +52,12 @@
     "odds_away": 3.2
   },
   {
-    "match_id": 558508,
-    "league": "Serie A",
-    "home": "SSC Napoli",
-    "away": "US Lecce",
-    "time": "19:45",
-    "date": "2026-12-05",
+    "match_id": 560672,
+    "league": "Premier League",
+    "home": "Tottenham Hotspur FC",
+    "away": "Arsenal FC",
+    "time": "16:30",
+    "date": "2026-12-06",
     "form": [
       "🟩",
       "🟨",
@@ -364,12 +78,12 @@
     "odds_away": 3.2
   },
   {
-    "match_id": 565875,
-    "league": "Bundesliga",
-    "home": "1. FC Union Berlin",
-    "away": "Hamburger SV",
-    "time": "14:30",
-    "date": "2026-12-05",
+    "match_id": 564768,
+    "league": "La Liga",
+    "home": "CA Osasuna",
+    "away": "Elche CF",
+    "time": "13:00",
+    "date": "2026-12-06",
     "form": [
       "🟩",
       "🟨",
@@ -390,12 +104,12 @@
     "odds_away": 3.2
   },
   {
-    "match_id": 565877,
-    "league": "Bundesliga",
-    "home": "Bayer 04 Leverkusen",
-    "away": "Borussia Mönchengladbach",
-    "time": "14:30",
-    "date": "2026-12-05",
+    "match_id": 564775,
+    "league": "La Liga",
+    "home": "Athletic Club",
+    "away": "Real Madrid CF",
+    "time": "15:15",
+    "date": "2026-12-06",
     "form": [
       "🟩",
       "🟨",
@@ -416,90 +130,12 @@
     "odds_away": 3.2
   },
   {
-    "match_id": 565879,
-    "league": "Bundesliga",
-    "home": "RB Leipzig",
-    "away": "1. FSV Mainz 05",
-    "time": "14:30",
-    "date": "2026-12-05",
-    "form": [
-      "🟩",
-      "🟨",
-      "🟩",
-      "⬛",
-      "🟩"
-    ],
-    "prediction": {
-      "market": "1X2",
-      "pick": "1",
-      "label": "Home Win",
-      "probability": 46,
-      "confidence": "Brave"
-    },
-    "value": false,
-    "odds_home": 2.2,
-    "odds_draw": 3.3,
-    "odds_away": 3.2
-  },
-  {
-    "match_id": 565881,
-    "league": "Bundesliga",
-    "home": "SC Freiburg",
-    "away": "TSG 1899 Hoffenheim",
-    "time": "14:30",
-    "date": "2026-12-05",
-    "form": [
-      "🟩",
-      "🟨",
-      "🟩",
-      "⬛",
-      "🟩"
-    ],
-    "prediction": {
-      "market": "1X2",
-      "pick": "1",
-      "label": "Home Win",
-      "probability": 46,
-      "confidence": "Brave"
-    },
-    "value": false,
-    "odds_home": 2.2,
-    "odds_draw": 3.3,
-    "odds_away": 3.2
-  },
-  {
-    "match_id": 565883,
-    "league": "Bundesliga",
-    "home": "FC Augsburg",
-    "away": "1. FC Köln",
-    "time": "14:30",
-    "date": "2026-12-05",
-    "form": [
-      "🟩",
-      "🟨",
-      "🟩",
-      "⬛",
-      "🟩"
-    ],
-    "prediction": {
-      "market": "1X2",
-      "pick": "1",
-      "label": "Home Win",
-      "probability": 46,
-      "confidence": "Brave"
-    },
-    "value": false,
-    "odds_home": 2.2,
-    "odds_draw": 3.3,
-    "odds_away": 3.2
-  },
-  {
-    "match_id": 565878,
-    "league": "Bundesliga",
-    "home": "Eintracht Frankfurt",
-    "away": "SV Werder Bremen",
+    "match_id": 564774,
+    "league": "La Liga",
+    "home": "Getafe CF",
+    "away": "Valencia CF",
     "time": "17:30",
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "form": [
       "🟩",
       "🟨",
@@ -520,12 +156,220 @@
     "odds_away": 3.2
   },
   {
-    "match_id": 559606,
+    "match_id": 564771,
+    "league": "La Liga",
+    "home": "Club Atlético de Madrid",
+    "away": "Real Betis Balompié",
+    "time": "20:00",
+    "date": "2026-12-06",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 558499,
+    "league": "Serie A",
+    "home": "Genoa CFC",
+    "away": "Torino FC",
+    "time": "11:30",
+    "date": "2026-12-06",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 558504,
+    "league": "Serie A",
+    "home": "SS Lazio",
+    "away": "Atalanta BC",
+    "time": "14:00",
+    "date": "2026-12-06",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 558500,
+    "league": "Serie A",
+    "home": "Juventus FC",
+    "away": "Udinese Calcio",
+    "time": "17:00",
+    "date": "2026-12-06",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 558505,
+    "league": "Serie A",
+    "home": "AC Milan",
+    "away": "Parma Calcio 1913",
+    "time": "19:45",
+    "date": "2026-12-06",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 565876,
+    "league": "Bundesliga",
+    "home": "FC Schalke 04",
+    "away": "Borussia Dortmund",
+    "time": "14:30",
+    "date": "2026-12-06",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 565880,
+    "league": "Bundesliga",
+    "home": "SV 07 Elversberg",
+    "away": "VfB Stuttgart",
+    "time": "16:30",
+    "date": "2026-12-06",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 559603,
     "league": "Ligue 1",
-    "home": "Lille OSC",
-    "away": "AJ Auxerre",
+    "home": "ES Troyes AC",
+    "away": "Olympique Lyonnais",
+    "time": "14:00",
+    "date": "2026-12-06",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 559608,
+    "league": "Ligue 1",
+    "home": "Stade Rennais FC 1901",
+    "away": "Stade Brestois 29",
     "time": "16:15",
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "form": [
       "🟩",
       "🟨",
@@ -546,90 +390,12 @@
     "odds_away": 3.2
   },
   {
-    "match_id": 559604,
+    "match_id": 559607,
     "league": "Ligue 1",
-    "home": "AS Monaco FC",
-    "away": "Angers SCO",
+    "home": "Olympique de Marseille",
+    "away": "OGC Nice",
     "time": "19:45",
-    "date": "2026-12-05",
-    "form": [
-      "🟩",
-      "🟨",
-      "🟩",
-      "⬛",
-      "🟩"
-    ],
-    "prediction": {
-      "market": "1X2",
-      "pick": "1",
-      "label": "Home Win",
-      "probability": 46,
-      "confidence": "Brave"
-    },
-    "value": false,
-    "odds_home": 2.2,
-    "odds_draw": 3.3,
-    "odds_away": 3.2
-  },
-  {
-    "match_id": 559605,
-    "league": "Ligue 1",
-    "home": "Racing Club de Lens",
-    "away": "Le Havre AC",
-    "time": "19:45",
-    "date": "2026-12-05",
-    "form": [
-      "🟩",
-      "🟨",
-      "🟩",
-      "⬛",
-      "🟩"
-    ],
-    "prediction": {
-      "market": "1X2",
-      "pick": "1",
-      "label": "Home Win",
-      "probability": 46,
-      "confidence": "Brave"
-    },
-    "value": false,
-    "odds_home": 2.2,
-    "odds_draw": 3.3,
-    "odds_away": 3.2
-  },
-  {
-    "match_id": 559610,
-    "league": "Ligue 1",
-    "home": "RC Strasbourg Alsace",
-    "away": "FC Lorient",
-    "time": "19:45",
-    "date": "2026-12-05",
-    "form": [
-      "🟩",
-      "🟨",
-      "🟩",
-      "⬛",
-      "🟩"
-    ],
-    "prediction": {
-      "market": "1X2",
-      "pick": "1",
-      "label": "Home Win",
-      "probability": 46,
-      "confidence": "Brave"
-    },
-    "value": false,
-    "odds_home": 2.2,
-    "odds_draw": 3.3,
-    "odds_away": 3.2
-  },
-  {
-    "match_id": 559611,
-    "league": "Ligue 1",
-    "home": "Paris FC",
-    "away": "Le Mans FC",
-    "time": "19:45",
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "form": [
       "🟩",
       "🟨",
