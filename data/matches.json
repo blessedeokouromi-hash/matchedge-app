@@ -1,11 +1,63 @@
 [
   {
-    "match_id": 564769,
-    "league": "La Liga",
-    "home": "Sevilla FC",
-    "away": "Málaga CF",
+    "match_id": 575413,
+    "league": "Champions League",
+    "home": "Villarreal CF",
+    "away": "Sabah FK",
+    "time": "17:45",
+    "date": "2026-12-08",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 575414,
+    "league": "Champions League",
+    "home": "Viking FK",
+    "away": "Feyenoord Rotterdam",
+    "time": "17:45",
+    "date": "2026-12-08",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 575415,
+    "league": "Champions League",
+    "home": "FC Barcelona",
+    "away": "Manchester City FC",
     "time": "20:00",
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "form": [
       "🟩",
       "🟨",
@@ -26,12 +78,12 @@
     "odds_away": 3.2
   },
   {
-    "match_id": 558506,
-    "league": "Serie A",
-    "home": "Venezia FC",
-    "away": "US Sassuolo Calcio",
-    "time": "17:30",
-    "date": "2026-12-07",
+    "match_id": 575416,
+    "league": "Champions League",
+    "home": "Aston Villa FC",
+    "away": "Paris Saint-Germain FC",
+    "time": "20:00",
+    "date": "2026-12-08",
     "form": [
       "🟩",
       "🟨",
@@ -52,12 +104,116 @@
     "odds_away": 3.2
   },
   {
-    "match_id": 558503,
-    "league": "Serie A",
-    "home": "ACF Fiorentina",
-    "away": "Cagliari Calcio",
-    "time": "19:45",
-    "date": "2026-12-07",
+    "match_id": 575417,
+    "league": "Champions League",
+    "home": "FC Bayern München",
+    "away": "SK Slavia Praha",
+    "time": "20:00",
+    "date": "2026-12-08",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 575418,
+    "league": "Champions League",
+    "home": "SSC Napoli",
+    "away": "Club Brugge KV",
+    "time": "20:00",
+    "date": "2026-12-08",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 575419,
+    "league": "Champions League",
+    "home": "AS Roma",
+    "away": "Sporting Clube de Portugal",
+    "time": "20:00",
+    "date": "2026-12-08",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 575420,
+    "league": "Champions League",
+    "home": "Manchester United FC",
+    "away": "RB Leipzig",
+    "time": "20:00",
+    "date": "2026-12-08",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 575421,
+    "league": "Champions League",
+    "home": "PAE AEK",
+    "away": "Galatasaray SK",
+    "time": "20:00",
+    "date": "2026-12-08",
     "form": [
       "🟩",
       "🟨",
