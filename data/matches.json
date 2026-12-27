@@ -1,11 +1,11 @@
 [
   {
-    "match_id": 560702,
+    "match_id": 560706,
     "league": "Premier League",
-    "home": "Aston Villa FC",
-    "away": "Leeds United FC",
-    "time": "12:30",
-    "date": "2026-12-26",
+    "home": "Coventry City FC",
+    "away": "Chelsea FC",
+    "time": "14:00",
+    "date": "2026-12-27",
     "form": [
       "🟩",
       "🟨",
@@ -26,12 +26,12 @@
     "odds_away": 3.2
   },
   {
-    "match_id": 560705,
+    "match_id": 560703,
     "league": "Premier League",
-    "home": "Everton FC",
-    "away": "Sunderland AFC",
-    "time": "15:00",
-    "date": "2026-12-26",
+    "home": "Manchester United FC",
+    "away": "Nottingham Forest FC",
+    "time": "16:30",
+    "date": "2026-12-27",
     "form": [
       "🟩",
       "🟨",
@@ -52,116 +52,12 @@
     "odds_away": 3.2
   },
   {
-    "match_id": 560708,
+    "match_id": 560704,
     "league": "Premier League",
-    "home": "Fulham FC",
-    "away": "Brighton & Hove Albion FC",
-    "time": "15:00",
-    "date": "2026-12-26",
-    "form": [
-      "🟩",
-      "🟨",
-      "🟩",
-      "⬛",
-      "🟩"
-    ],
-    "prediction": {
-      "market": "1X2",
-      "pick": "1",
-      "label": "Home Win",
-      "probability": 46,
-      "confidence": "Brave"
-    },
-    "value": false,
-    "odds_home": 2.2,
-    "odds_draw": 3.3,
-    "odds_away": 3.2
-  },
-  {
-    "match_id": 560709,
-    "league": "Premier League",
-    "home": "Tottenham Hotspur FC",
-    "away": "AFC Bournemouth",
-    "time": "15:00",
-    "date": "2026-12-26",
-    "form": [
-      "🟩",
-      "🟨",
-      "🟩",
-      "⬛",
-      "🟩"
-    ],
-    "prediction": {
-      "market": "1X2",
-      "pick": "1",
-      "label": "Home Win",
-      "probability": 46,
-      "confidence": "Brave"
-    },
-    "value": false,
-    "odds_home": 2.2,
-    "odds_draw": 3.3,
-    "odds_away": 3.2
-  },
-  {
-    "match_id": 560711,
-    "league": "Premier League",
-    "home": "Ipswich Town FC",
-    "away": "Brentford FC",
-    "time": "15:00",
-    "date": "2026-12-26",
-    "form": [
-      "🟩",
-      "🟨",
-      "🟩",
-      "⬛",
-      "🟩"
-    ],
-    "prediction": {
-      "market": "1X2",
-      "pick": "1",
-      "label": "Home Win",
-      "probability": 46,
-      "confidence": "Brave"
-    },
-    "value": false,
-    "odds_home": 2.2,
-    "odds_draw": 3.3,
-    "odds_away": 3.2
-  },
-  {
-    "match_id": 560710,
-    "league": "Premier League",
-    "home": "Hull City AFC",
-    "away": "Liverpool FC",
-    "time": "17:30",
-    "date": "2026-12-26",
-    "form": [
-      "🟩",
-      "🟨",
-      "🟩",
-      "⬛",
-      "🟩"
-    ],
-    "prediction": {
-      "market": "1X2",
-      "pick": "1",
-      "label": "Home Win",
-      "probability": 46,
-      "confidence": "Brave"
-    },
-    "value": false,
-    "odds_home": 2.2,
-    "odds_draw": 3.3,
-    "odds_away": 3.2
-  },
-  {
-    "match_id": 560707,
-    "league": "Premier League",
-    "home": "Newcastle United FC",
-    "away": "Manchester City FC",
-    "time": "20:00",
-    "date": "2026-12-26",
+    "home": "Crystal Palace FC",
+    "away": "Arsenal FC",
+    "time": "19:00",
+    "date": "2026-12-27",
     "form": [
       "🟩",
       "🟨",
