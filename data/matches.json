@@ -1,11 +1,531 @@
 [
   {
-    "match_id": 560724,
+    "match_id": 560730,
     "league": "Premier League",
-    "home": "Leeds United FC",
-    "away": "Everton FC",
+    "home": "Brighton & Hove Albion FC",
+    "away": "Manchester United FC",
+    "time": "12:30",
+    "date": "2027-01-02",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 560723,
+    "league": "Premier League",
+    "home": "Brentford FC",
+    "away": "Crystal Palace FC",
+    "time": "15:00",
+    "date": "2027-01-02",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 560725,
+    "league": "Premier League",
+    "home": "Arsenal FC",
+    "away": "Ipswich Town FC",
+    "time": "15:00",
+    "date": "2027-01-02",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 560726,
+    "league": "Premier League",
+    "home": "Sunderland AFC",
+    "away": "Hull City AFC",
+    "time": "15:00",
+    "date": "2027-01-02",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 560727,
+    "league": "Premier League",
+    "home": "Liverpool FC",
+    "away": "Coventry City FC",
+    "time": "15:00",
+    "date": "2027-01-02",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 560729,
+    "league": "Premier League",
+    "home": "Nottingham Forest FC",
+    "away": "Fulham FC",
+    "time": "15:00",
+    "date": "2027-01-02",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 560722,
+    "league": "Premier League",
+    "home": "AFC Bournemouth",
+    "away": "Aston Villa FC",
+    "time": "17:30",
+    "date": "2027-01-02",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 564807,
+    "league": "La Liga",
+    "home": "Rayo Vallecano de Madrid",
+    "away": "Club Atlético de Madrid",
+    "time": "13:00",
+    "date": "2027-01-02",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 564800,
+    "league": "La Liga",
+    "home": "Levante UD",
+    "away": "Valencia CF",
+    "time": "15:15",
+    "date": "2027-01-02",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 564799,
+    "league": "La Liga",
+    "home": "Real Sociedad de Fútbol",
+    "away": "CA Osasuna",
+    "time": "17:30",
+    "date": "2027-01-02",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 564805,
+    "league": "La Liga",
+    "home": "RCD Espanyol de Barcelona",
+    "away": "FC Barcelona",
     "time": "20:00",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 558473,
+    "league": "Serie A",
+    "home": "Cagliari Calcio",
+    "away": "Genoa CFC",
+    "time": "11:30",
+    "date": "2027-01-02",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 558474,
+    "league": "Serie A",
+    "home": "Torino FC",
+    "away": "Venezia FC",
+    "time": "14:00",
+    "date": "2027-01-02",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 558478,
+    "league": "Serie A",
+    "home": "ACF Fiorentina",
+    "away": "SS Lazio",
+    "time": "14:00",
+    "date": "2027-01-02",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 558471,
+    "league": "Serie A",
+    "home": "AS Roma",
+    "away": "Frosinone Calcio",
+    "time": "17:00",
+    "date": "2027-01-02",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 558475,
+    "league": "Serie A",
+    "home": "AC Monza",
+    "away": "AC Milan",
+    "time": "19:45",
+    "date": "2027-01-02",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 559587,
+    "league": "Ligue 1",
+    "home": "Stade Brestois 29",
+    "away": "Olympique de Marseille",
+    "time": "16:00",
+    "date": "2027-01-02",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 559588,
+    "league": "Ligue 1",
+    "home": "ES Troyes AC",
+    "away": "Stade Rennais FC 1901",
+    "time": "20:00",
+    "date": "2027-01-02",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 559589,
+    "league": "Ligue 1",
+    "home": "Toulouse FC",
+    "away": "Angers SCO",
+    "time": "20:00",
+    "date": "2027-01-02",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 559590,
+    "league": "Ligue 1",
+    "home": "AS Monaco FC",
+    "away": "OGC Nice",
+    "time": "20:00",
+    "date": "2027-01-02",
+    "form": [
+      "🟩",
+      "🟨",
+      "🟩",
+      "⬛",
+      "🟩"
+    ],
+    "prediction": {
+      "market": "1X2",
+      "pick": "1",
+      "label": "Home Win",
+      "probability": 46,
+      "confidence": "Brave"
+    },
+    "value": false,
+    "odds_home": 2.2,
+    "odds_draw": 3.3,
+    "odds_away": 3.2
+  },
+  {
+    "match_id": 559592,
+    "league": "Ligue 1",
+    "home": "FC Lorient",
+    "away": "AJ Auxerre",
+    "time": "20:00",
+    "date": "2027-01-02",
     "form": [
       "🟩",
       "🟨",
